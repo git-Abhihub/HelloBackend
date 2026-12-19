@@ -4,7 +4,7 @@ public class App {
 
         System.out.println("Hello Backend!");
 
-        System.out.println("My Java development environment is ready.");
+        System.out.println("welcome to backend development journey.");
 
     }
 }
